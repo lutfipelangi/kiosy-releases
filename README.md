@@ -262,6 +262,8 @@ If Kiosy is useful to you, consider giving the repository a ⭐ Star. It helps m
 
 <div align="center">
 
+  <img src="docs/assets/brand/kiosy-mascot-float.svg" alt="Kiosy Mascot" width="150" />
+
   <h3>Kiosy</h3>
 
   <strong>Your AI Team. One Workspace.</strong>
